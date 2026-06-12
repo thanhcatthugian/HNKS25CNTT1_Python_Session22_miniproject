@@ -1,0 +1,33 @@
+2026-06-11 14:23:17,703 - INFO - User viewed the device list
+2026-06-11 14:23:55,907 - INFO - User viewed the device list
+2026-06-11 14:24:12,215 - INFO - User viewed the device list
+2026-06-11 14:24:30,417 - INFO - User viewed the device list
+2026-06-11 14:24:56,078 - INFO - User viewed the device list
+2026-06-11 14:25:08,530 - INFO - User viewed the device list
+2026-06-11 14:25:35,918 - INFO - User viewed the device list
+2026-06-11 15:54:11,466 - WARNING - Update information failed. Not found id M03 in the list
+2026-06-11 15:54:20,474 - ERROR - User tried to enter wrong type of new_index
+2026-06-11 15:54:23,186 - ERROR - User tried to enter new_index lower or equal to the old one
+2026-06-11 15:54:23,887 - ERROR - User tried to enter wrong type of new_index
+2026-06-11 15:54:28,460 - ERROR - User tried to enter new_index lower or equal to the old one
+2026-06-11 15:54:33,574 - INFO - Successfully update new index for M01
+2026-06-11 15:55:05,972 - WARNING - Update information failed. Not found id M03 in the list
+2026-06-11 15:55:10,694 - ERROR - User tried to enter wrong type of new_index
+2026-06-11 15:55:12,390 - ERROR - User tried to enter new_index lower or equal to the old one
+2026-06-11 15:55:12,958 - ERROR - User tried to enter wrong type of new_index
+2026-06-11 15:55:17,137 - ERROR - User tried to enter new_index lower or equal to the old one
+2026-06-11 15:55:18,857 - INFO - Successfully update new index for M01
+2026-06-11 15:55:22,326 - INFO - User viewed the device list
+2026-06-11 16:09:07,699 - INFO - User left the menu
+2026-06-11 16:12:48,347 - WARNING - Update information failed. Not found id M03 in the list
+2026-06-11 16:12:50,192 - INFO - Device M01 still in the safe range so it will keep its status
+2026-06-11 16:13:13,995 - INFO - Successfully update new index for M01
+2026-06-11 16:13:18,968 - WARNING - [Warning]: System M01 is already overwheelmed the safty consume rate, change status into OVERLOAD!
+2026-06-11 16:13:21,580 - INFO - User viewed the device list
+2026-06-11 16:13:28,179 - WARNING - User tried to update status overload for M01 which alredy been overload before
+2026-06-11 16:13:32,304 - INFO - User left the menu
+2026-06-11 16:32:17,091 - INFO - User left the menu
+2026-06-11 16:32:27,796 - INFO - User left the menu
+2026-06-11 16:38:52,533 - INFO - User just displayed total amount of consumed electricity and total fee that they have to pay after discount from government
+2026-06-11 16:38:59,022 - INFO - User left the menu
+2026-06-11 16:43:55 - INFO - User left the menu
